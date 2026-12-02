@@ -162,6 +162,8 @@ public class RegisterActivity extends AppCompatActivity {
                                 userData.put("uid", user.getUid());
                                 userData.put("fullName", fullName);
                                 userData.put("email", email);
+                                userData.put("phoneNumber", "");
+                                userData.put("address", "");
                                 userData.put("createdAt", System.currentTimeMillis());
 
                                 FirebaseDatabase.getInstance("https://vendora-1b24e-default-rtdb.asia-southeast1.firebasedatabase.app")
