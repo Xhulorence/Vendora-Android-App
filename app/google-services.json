@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "802467397559",
+    "project_id": "vendora-1b24e",
+    "firebase_url": "https://vendora-1b24e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "storage_bucket": "vendora-1b24e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802467397559:android:e219e17d63a4f1b123f232",
+        "android_client_info": {
+          "package_name": "com.example.vendora_buyandsellapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrh39T5tLDjeyZfwpI0DFWRwuzheyeG18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802467397559:android:e219e17d63a4f1b123f232",
+        "android_client_info": {
+          "package_name": "com.comapany.vendora_buyandsellapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrh39T5tLDjeyZfwpI0DFWRwuzheyeG18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

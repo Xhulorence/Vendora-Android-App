@@ -1,0 +1,151 @@
+<resources>
+    <string name="app_name">Vendora</string>
+
+    <!-- Authentication Strings -->
+    <string name="login_heading">Step into the Future of\nBuy and Sell</string>
+    <string name="login_subtitle">No account yet? You can create one by registering.</string>
+    <string name="register_heading">Create an account</string>
+    <string name="register_subtitle">Already have an account? Switch to Login.</string>
+
+    <string name="tab_login">Login</string>
+    <string name="tab_register">Register</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+
+    <string name="label_email">Email Address</string>
+    <string name="hint_email">name@example.com</string>
+
+    <string name="label_password">Password</string>
+    <string name="hint_password">••••••••••••</string>
+
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="hint_confirm_password">••••••••••••</string>
+
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <string name="btn_login">Login</string>
+    <string name="btn_create_account">Create account</string>
+
+    <string name="or_continue_with">Or continue with</string>
+    <string name="btn_google">Google</string>
+    <string name="btn_apple">Apple</string>
+
+    <!-- Home Page Strings -->
+    <string name="welcome_title">Hello, welcome to Vendora!</string>
+    <string name="welcome_subtitle">Your next great find is just around the corner.</string>
+    <string name="hint_search">What are you looking for?</string>
+
+    <string name="banner_tag">MAKE ROOM FOR MORE</string>
+    <string name="banner_title">Good things deserve\na second home.</string>
+    <string name="banner_btn">Start selling</string>
+
+    <string name="section_categories">Explore categories</string>
+    <string name="link_see_all">See all</string>
+
+    <string name="section_fresh_finds">Fresh finds near you</string>
+    <string name="location_within">Within 10 km</string>
+    <string name="link_view_all">View all</string>
+
+    <string name="cat_all">All Items</string>
+    <string name="cat_electronics">Electronics</string>
+    <string name="cat_fashion">Fashion</string>
+    <string name="cat_home">Home</string>
+    <string name="cat_sports">Sports</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_sell">Sell</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Explore Page Strings -->
+    <string name="explore_title">Explore</string>
+    <string name="section_browse_categories">Browse Categories</string>
+    <string name="section_filters">Filters</string>
+    <string name="link_clear_all">Clear all</string>
+    <string name="label_price_range">Price Range</string>
+    <string name="hint_select_price_range">Select price range</string>
+    <string name="preset_price_0_500">₱0 – ₱500+</string>
+    <string name="label_condition">Condition</string>
+    <string name="condition_all">All</string>
+    <string name="condition_like_new">Like New</string>
+    <string name="condition_good">Good</string>
+    <string name="condition_used">Used</string>
+    <string name="label_sort_by">Sort By</string>
+    <string name="sort_most_relevant">Most Relevant</string>
+    <string name="sort_newest_first">Newest First</string>
+    <string name="sort_price_low_high">Price: Low to High</string>
+    <string name="sort_price_high_low">Price: High to Low</string>
+    <string name="btn_show_results">Show Results</string>
+    <string name="no_results_found">No products found matching your filters.</string>
+
+    <!-- Create Listing Page Strings -->
+    <string name="create_post_title">Create Post</string>
+    <string name="create_post_subtitle">Sell your items on Vendora</string>
+    <string name="upload_title">Add Product Photos</string>
+    <string name="upload_subtitle">Show buyers what makes your item special.</string>
+    <string name="upload_note">0 / 5 photos  •  JPG or PNG</string>
+    <string name="section_item_details">Item details</string>
+    <string name="subtitle_item_details">A few details help the right buyer find you.</string>
+    <string name="label_product_title">Product title</string>
+    <string name="hint_product_title">What are you selling?</string>
+    <string name="label_product_description">Product Description</string>
+    <string name="subtitle_product_description">Describe your item to help buyers understand what you\'re selling.</string>
+    <string name="hint_product_description">Describe your product, its features, and condition…</string>
+    <string name="label_category">Category</string>
+    <string name="hint_select_category">Select a category</string>
+    <string name="label_price">Price</string>
+    <string name="hint_price">0.00</string>
+    <string name="label_condition_field">Condition</string>
+    <string name="hint_select_condition">Select condition</string>
+    <string name="btn_post_listing">Post Listing</string>
+
+    <!-- My Listings Page Strings -->
+    <string name="my_listings_title">My Listings</string>
+    <string name="my_listings_subtitle">All your items, together in one place.</string>
+    <string name="summary_card_title">Items in your list</string>
+    <string name="summary_card_subtitle">Review, add, or remove your items.</string>
+    <string name="section_your_items">Your items</string>
+    <string name="btn_add_plus">Add+</string>
+    <string name="btn_buy">Buy</string>
+    <string name="terms_agreement_text">By clicking box below, you confirm that you read and agree to the terms and conditions.</string>
+    <string name="delete_listing_dialog_title">Delete Listing</string>
+    <string name="delete_listing_dialog_msg">Are you sure you want to remove this item from your listings?</string>
+    <string name="no_listings_found">You currently have no posted listings.</string>
+
+    <!-- Favorites Page Strings -->
+    <string name="favorites_title">Favorites</string>
+    <string name="no_favorites_title">No favorites yet</string>
+    <string name="no_favorites_subtitle">Items you save will appear here so you can\neasto find them later.</string>
+    <string name="btn_explore_items">Explore Items</string>
+
+    <!-- Profile Page Strings -->
+    <string name="profile_title">Profile</string>
+    <string name="my_profile_title">My Profile</string>
+    <string name="my_profile_subtitle">Manage your account and preferences.</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="section_account_info">Account Information</string>
+    <string name="section_my_account">My Account</string>
+    <string name="option_my_listings">My Listings</string>
+    <string name="option_my_favorites">My Favorites</string>
+    <string name="option_account_info">Account Details</string>
+    <string name="account_info_btn">Account Info</string>
+    <string name="label_name">Name</string>
+    <string name="label_number">Number</string>
+    <string name="label_email_profile">Email</string>
+    <string name="label_address">Address</string>
+    <string name="btn_my_listings_access">My Listings</string>
+    <string name="btn_logout">LOG OUT</string>
+    <string name="logout_dialog_title">Logout</string>
+    <string name="logout_dialog_msg">Are you sure you want to log out?</string>
+
+    <!-- Inbox Page Strings -->
+    <string name="inbox_title">Inbox</string>
+    <string name="inbox_subtitle">Your conversations in one place.</string>
+    <string name="hint_search_conversations">Search conversations…</string>
+    <string name="tab_all_conversations">All</string>
+    <string name="no_messages_title">No messages yet</string>
+    <string name="no_messages_subtitle">Your conversations with buyers and sellers\nwill appear here.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Vendora Brand Colors -->
+    <color name="vendora_navy">#14243A</color>
+    <color name="vendora_yellow">#FFC928</color>
+    <color name="vendora_yellow_pressed">#E5B41C</color>
+    <color name="vendora_yellow_light">#FFF8E1</color>
+    <color name="vendora_input_bg">#F5F6F8</color>
+    <color name="vendora_input_stroke">#E2E8F0</color>
+    <color name="vendora_gray_text">#7E8B9B</color>
+    <color name="vendora_dark_text">#14243A</color>
+    <color name="vendora_light_gray">#E2E8F0</color>
+    <color name="vendora_toggle_bg">#EAECEF</color>
+    <color name="vendora_red_heart">#E53935</color>
+    <color name="vendora_banner_bg">#14243A</color>
+    <color name="vendora_card_bg">#FFFFFF</color>
+    <color name="vendora_badge_bg">#CCFFFFFF</color>
+</resources>

@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Chat bubble 1 -->
+    <path
+        android:fillColor="#14243A"
+        android:pathData="M30,30 L90,30 C95.5,30 100,34.5 100,40 L100,70 C100,75.5 95.5,80 90,80 L50,80 L30,95 L30,80 C24.5,80 20,75.5 20,70 L20,40 C20,34.5 24.5,30 30,30 Z" />
+    <!-- Chat dots -->
+    <path
+        android:fillColor="#FFC928"
+        android:pathData="M40,55 A5,5 0 1,1 40,54.9 Z" />
+    <path
+        android:fillColor="#FFC928"
+        android:pathData="M60,55 A5,5 0 1,1 60,54.9 Z" />
+    <path
+        android:fillColor="#FFC928"
+        android:pathData="M80,55 A5,5 0 1,1 80,54.9 Z" />
+</vector>
